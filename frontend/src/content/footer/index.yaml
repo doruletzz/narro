@@ -9,6 +9,9 @@ columns:
       - label: Servicii
         href: /servicii
         icon: none
+      - label: Galerie De Proiecte
+        href: /galerie-de-proiecte
+        icon: none
       - label: Program Social
         href: /program-social
         icon: none

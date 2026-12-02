@@ -33,6 +33,7 @@ const PAGES = [
   { slug: '/', label: 'index', description: 'Hero / Landing' },
   { slug: '/servicii', label: 'servicii', description: 'Services' },
   { slug: '/studii-de-caz', label: 'studii-de-caz', description: 'Case Studies List' },
+  { slug: '/galerie-de-proiecte', label: 'galerie-de-proiecte', description: 'Project Gallery List' },
   { slug: '/studiu-de-caz/startupx', label: 'studiu-de-caz-startupx', description: 'Case Study Detail (StartupX)' },
   { slug: '/studiu-de-caz/brandy', label: 'studiu-de-caz-brandy', description: 'Case Study Detail (Brandy)' },
   { slug: '/program-social', label: 'program-social', description: 'Social Program' },

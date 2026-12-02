@@ -131,9 +131,10 @@ export const servicii = singleton({
   },
 });
  
-// NOTE: the listing page (src/pages/studii-de-caz.astro) reads its cards
-// directly from the `studiiDeCaz` collection below — there is no separate
-// singleton for it. (A singleton file inside the collection directory would
+// NOTE: the listing pages (src/pages/studii-de-caz.astro and
+// src/pages/galerie-de-proiecte.astro) read their cards directly from the
+// `studiiDeCaz` / `galerieProiecte` collections below — there are no separate
+// singletons for them. (A singleton file inside a collection directory would
 // be picked up by the collection reader and break it.)
 
 export default config({
@@ -153,6 +154,23 @@ export default config({
     studiiDeCaz: collection({
       label: 'Studii de Caz (detaliat)',
       path: 'src/content/studii-de-caz/*',
+      slugField: 'slug',
+      schema: {
+        slug: fields.slug({ name: { label: 'Slug' } }),
+        title: fields.text({ label: 'Titlu' }),
+        tag: fields.text({ label: 'Etichetă (afișată pe card)' }),
+        bannerImage: fields.image({
+          label: 'Imagine banner',
+          directory: 'public',
+          publicPath: '/',
+        }),
+        bannerImageAlt: fields.text({ label: 'Text alternativ imagine' }),
+        content: fields.mdx({ label: 'Conținut', extension: 'md' }),
+      },
+    }),
+    galerieProiecte: collection({
+      label: 'Galerie de Proiecte (detaliat)',
+      path: 'src/content/galerie-de-proiecte/*',
       slugField: 'slug',
       schema: {
         slug: fields.slug({ name: { label: 'Slug' } }),

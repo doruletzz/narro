@@ -30,6 +30,20 @@ export const figmaMappings = {
     nodeId: '216:1511',
     description: 'Detailed case study with hero image, context, problem, approach, and results sections',
   },
+  // Project gallery list (same layout as case studies, cards at double width)
+  '/galerie-de-proiecte': {
+    fileKey: 'gUoTx1XuP2c6onlGeREnkt',
+    frameName: 'Studii de Caz Page',
+    nodeId: '216:1217',
+    description: 'Project gallery page — same layout as case studies, cards at double width',
+  },
+  // Individual project detail (same layout as case study detail)
+  '/galerie-de-proiecte/[slug]': {
+    fileKey: 'gUoTx1XuP2c6onlGeREnkt',
+    frameName: 'Studiu de Caz Page',
+    nodeId: '216:1511',
+    description: 'Project detail — same layout as case study detail',
+  },
   // Social program page
   '/program-social': {
     fileKey: 'gUoTx1XuP2c6onlGeREnkt',
